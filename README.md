@@ -1,4 +1,4 @@
-Hi, I'm Hussein
+Hello, I'm Hussein
 I'm a front-end developer.
 who is interested in designing clean and responsive user interfaces.
 I'm currently learning Django to become a full-stack developer.
